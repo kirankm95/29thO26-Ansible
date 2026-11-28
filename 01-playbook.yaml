@@ -1,1 +1,7 @@
 #this is first yaml playbook in ansible
+- name: ping playbook
+  become: yes
+  hosts: web
+  tasks:
+  - name: ping task
+    ansible.builtin.ping:
