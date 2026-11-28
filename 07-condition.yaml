@@ -1,0 +1,21 @@
+- name: condition playbook
+  become: yes
+  hosts: localhost
+  ignore_errors: true
+  tasks:
+  - name: check user exist or not
+    ansible.builtin.command: id roboshop
+    register: user
+
+  - name: print variable
+    ansible.builtin.debug:
+      msg: "user outout is: {{user}}"
+  
+  - name: print return code
+    ansible.builtin.debug:
+      msg: "return code is: {{user.rc}}"
+
+  - name: create user on condition
+    ansible.builtin.user:
+      name: roboshop
+    when: user.rc != 0
