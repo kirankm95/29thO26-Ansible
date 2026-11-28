@@ -6,5 +6,8 @@
     WISHES: "Good morning"
   tasks:
   - name: variables task
+    vars:
+      PERSON: "Kumar"
+      WISHES: "Good evening" 
     ansible.builtin.debug:
       msg: "person is: {{PERSON}} and wishes is: {{WISHES}}"
