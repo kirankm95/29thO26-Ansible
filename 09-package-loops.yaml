@@ -9,6 +9,6 @@
       state: present
     loop:
     - git
-    - ansible
+    - ansible*
     - mysql
     - nginx
