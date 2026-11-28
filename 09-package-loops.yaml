@@ -12,5 +12,5 @@
     - ansible
     - mysql
     - nginx
-    - net-tools
+    - "net-tools"
     - zip
