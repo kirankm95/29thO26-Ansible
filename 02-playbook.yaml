@@ -11,3 +11,12 @@
     ansible.builtin.service:
       name: nginx
       state: started
+
+  - name: install rsync
+    ansible.builtin.package:
+      name: rsync
+      state: present
+  - name: start nginx
+    ansible.builtin.service:
+      name: rsync
+      state: started
