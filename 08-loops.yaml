@@ -1,0 +1,13 @@
+- name: playbook for loops
+  hosts: localhost
+  become: yes
+  ignore_erros: true
+  tasks:
+  - name: task for loops
+    ansible.builtin.debug:
+      msg: "username is {{item}}"
+  loops:
+  - KKU
+  - kirannn
+  - kumarrr
+  - uppu
