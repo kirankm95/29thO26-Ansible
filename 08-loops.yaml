@@ -6,8 +6,8 @@
   - name: task for loops
     ansible.builtin.debug:
       msg: "username is {{item}}"
-  loop:
-  - KKU
-  - kirannn
-  - kumarrr
-  - uppu
+    loop:
+    - KKU
+    - kirannn
+    - kumarrr
+    - uppu
