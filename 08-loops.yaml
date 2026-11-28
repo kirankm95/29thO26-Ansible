@@ -1,7 +1,7 @@
 - name: playbook for loops
   hosts: localhost
   become: yes
-  ignore_erros: true
+  ignore_erross: true
   tasks:
   - name: task for loops
     ansible.builtin.debug:
