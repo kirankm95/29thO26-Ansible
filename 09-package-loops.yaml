@@ -10,7 +10,7 @@
     loop:
     - git
     - ansible
-    - mysql*
-    - nginx*
+    - mysql
+    - nginx
     - net-tools
-    - zip*
+    - zip
