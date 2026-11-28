@@ -1,0 +1,16 @@
+- name: install packages in loops
+  become: yes
+  hosts: localhost
+  ignore_errors: true
+  tasks:
+  - name: install packages
+    ansible.builtin.package:
+      name: {{item}}
+      state: present
+    loop:
+    - git
+    - ansible
+    - mysql*
+    - nginx*
+    - net-tools
+    - zip*
