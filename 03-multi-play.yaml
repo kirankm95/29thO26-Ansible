@@ -1,13 +1,15 @@
 - name: first play
   hosts: localhost
   become: yes
-  - task: first task
+  tasks:
+  - name: first taskww
     ansible.builtin.debug:
       msg: "this is from play1 task1"
   
 - name: second play
   hosts: localhost
   become: yes
-  - task: second task
+  tasks:
+  - name: second taskwww
     ansible.builtin.debug:
       msg: "this is from play2 task2"
