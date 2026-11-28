@@ -1,0 +1,10 @@
+- name: variables playbook
+  hosts: localhost
+  become: yes
+  vars:
+    PERSON: "Kiran"
+    WISHES: "Good morning"
+  tasks:
+  - name: variables task
+    ansible.builtin.debug:
+      msg: "person is: {{PERSON}} and wishes is: {{WISHES}}"

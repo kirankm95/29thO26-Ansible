@@ -2,7 +2,7 @@
   hosts: localhost
   become: yes
   tasks:
-  - name: first taskww
+  - name: first task
     ansible.builtin.debug:
       msg: "this is from play1 task1"
   
@@ -10,6 +10,6 @@
   hosts: localhost
   become: yes
   tasks:
-  - name: second taskwww
+  - name: second task
     ansible.builtin.debug:
       msg: "this is from play2 task2"
