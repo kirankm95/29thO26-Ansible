@@ -1,0 +1,13 @@
+#this is first yaml playbook in ansible
+- name: ping playbook
+  become: yes
+  hosts: web
+  tasks:
+  - name: install nginx
+    ansible.builtin.package:
+      name: nginx
+      state: present
+  - name: start nginx
+    ansible.builtin.service:
+      name: nginx
+      state: started
